@@ -3,5 +3,5 @@ description: Trivial composite action for updep live tests
 runs:
   using: composite
   steps:
-    - run: echo "updep-test-action v1.0.0"
+    - run: echo "updep-test-action v1.0.0 (moved tag)"
       shell: bash
